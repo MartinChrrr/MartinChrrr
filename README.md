@@ -11,10 +11,10 @@ Je prépare mon titre **Concepteur Développeur d'Applications** (Bac+3) chez Ha
 ### 🛠 Stack actuelle
 
 ```
-Back-end       PHP · Node.js · Express · TypeScript
+Back-end       C# · PHP · Node.js · Express · TypeScript
 Front-end      React · React Router · SSR · Tailwind
-Bases de données   PostgreSQL · MySQL · Neo4j
-Outils         Git · Docker · Linux · Jira  · Cursor · Claude Code 
+Bases de données   PostgreSQL · MySQL · Neo4j · MongoDB
+Outils         Git · Docker · Linux · Jira · Azure · Cursor · Claude Code 
 ```
 
 ### 📂 Projets
